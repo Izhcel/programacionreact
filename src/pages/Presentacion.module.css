@@ -1,0 +1,51 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #f4f6f9;
+}
+
+.card {
+  background-color: white;
+  border: 3px solid #2563eb; /* Borde azul */
+  border-radius: 15px;
+  padding: 40px;
+  width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.subtitle {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.text {
+  font-size: 17px;
+  margin: 10px 0;
+  color: #374151;
+}
+
+.button {
+  margin-top: 25px;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  background-color: #1e40af;
+  transform: scale(1.05);
+}
